@@ -5,6 +5,7 @@ Aplicación de consola desarrollada en C# como proyecto personal de aprendizaje.
 ## Funcionalidades
 - Agregar tareas.
 - Listar las tareas registradas.
+- Guardar y recuperar tareas desde un archivo de texto.
 - Salir del programa.
 
 ## Tecnologías
@@ -25,14 +26,15 @@ dotnet run
 - Condicionales `if`.
 - Ciclos `while` y `foreach`.
 - Colecciones `List<string>`.
+- Lectura y escritura de archivos de texto.
 
 ## Estado actual
-Las tareas se almacenan en memoria durante la ejecución del programa. Al cerrarlo, se pierden.
+Las tareas se guardan automáticamente en `tareas.txt` y se recuperan al volver a iniciar el programa. El archivo de datos local está excluido de Git mediante `.gitignore`.
 
 ## Próximas mejoras
 - Validar entradas.
-- Guardar las tareas en un archivo.
 - Marcar tareas como completadas.
+- Eliminar tareas.
 
 ## Autor
 José Zapata
