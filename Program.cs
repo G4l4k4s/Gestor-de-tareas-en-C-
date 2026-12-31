@@ -1,5 +1,9 @@
 ﻿List<string> tareas = new List<string>();
-
+string archivo = "tareas.txt";
+if (File.Exists(archivo))
+{
+    tareas = File.ReadAllLines(archivo).ToList();
+}
 while (true)
 {
     Console.WriteLine("1 - Agregar tarea");
@@ -16,6 +20,7 @@ while (true)
         String tarea = Console.ReadLine();
         Console.WriteLine($"Tarea agregada: {tarea}");
         tareas.Add(tarea);
+        File.WriteAllLines(archivo, tareas);
         Console.WriteLine("Tarea agregada correctamente.");
     }
     if (opcion == "2")

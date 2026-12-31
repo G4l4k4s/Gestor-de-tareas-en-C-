@@ -480,3 +480,6 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+#Archivos generedos por la palicacion de C# Gestor de tareas
+tareas.txt
